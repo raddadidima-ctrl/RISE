@@ -1,0 +1,17 @@
+{
+  "intercept": 34.45974989594305,
+  "coefficients": {
+    "age": -0.7048801602056662,
+    "height_cm": 0.0674146632671545,
+    "weight_kg": 0.019065356313923247,
+    "movement_sprint_speed": 0.04746069033580119,
+    "power_stamina": -0.030910891789894757,
+    "power_strength": 0.0675622899745807,
+    "movement_balance": 0.012189819794386363,
+    "attacking_crossing": -0.025699139778190314,
+    "attacking_finishing": 0.06435594258366771,
+    "skill_dribbling": 0.0040648108516086676,
+    "skill_ball_control": 0.39057233064736424,
+    "defending": 0.14583175455645897
+  }
+}
